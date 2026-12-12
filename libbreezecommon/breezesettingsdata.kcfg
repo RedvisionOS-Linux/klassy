@@ -895,7 +895,7 @@
 
     <!-- top bottom margins % for maximized windows -->
     <entry name="PercentMaximizedTopBottomMargins" type = "Int">
-       <default>85</default>
+       <default>100</default>
        <min>0</min>
        <max>100</max>
     </entry>
