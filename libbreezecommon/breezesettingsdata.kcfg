@@ -968,7 +968,7 @@
             <choice name="WindowOutlineCustomWithContrast" />
         </choices>
         <default param ="Active">WindowOutlineNone</default>
-        <default param ="Inactive">WindowOutlineContrast</default>
+        <default param ="Inactive">WindowOutlineNone</default>
     </entry>
 
 
