@@ -143,7 +143,7 @@
     </entry>
 
     <entry name="ColorizeWindowOutlineWithButton" type = "Bool">
-        <default>true</default>
+        <default>false</default>
     </entry>
 
     <!-- ______________________________ANIMATIONS______________________________ -->
