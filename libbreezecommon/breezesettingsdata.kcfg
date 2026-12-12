@@ -505,7 +505,7 @@
                 <value>Active</value>
             </values>
         </parameter>
-        <default>false</default>
+        <default>true</default>
     </entry>
 
     <entry name="ShowIconOnHover$(ShowIconOnHoverActive)" type = "Bool">
@@ -515,7 +515,7 @@
                 <value>Active</value>
             </values>
         </parameter>
-        <default>false</default>
+        <default>true</default>
     </entry>
 
     <entry name="ShowBackgroundOnHover$(ShowBackgroundOnHoverActive)" type = "Bool">
@@ -545,7 +545,7 @@
                 <value>Active</value>
             </values>
         </parameter>
-        <default>false</default>
+        <default>true</default>
     </entry>
 
     <entry name="ShowBackgroundNormally$(ShowBackgroundNormallyActive)" type = "Bool">
@@ -664,7 +664,7 @@
                 <value>Active</value>
             </values>
         </parameter>
-        <default>false</default>
+        <default>true</default>
     </entry>
 
     <entry name="ShowCloseBackgroundOnPress$(ShowCloseBackgroundOnPressActive)" type = "Bool">
@@ -694,7 +694,7 @@
                 <value>Active</value>
             </values>
         </parameter>
-        <default>false</default>
+        <default>true</default>
     </entry>
 
     <entry name="ShowCloseBackgroundOnHover$(ShowCloseBackgroundOnHoverActive)" type = "Bool">
@@ -724,7 +724,7 @@
                 <value>Active</value>
             </values>
         </parameter>
-        <default>false</default>
+        <default>true</default>
     </entry>
 
     <entry name="ShowCloseBackgroundNormally$(ShowCloseBackgroundNormallyActive)" type = "Bool">
