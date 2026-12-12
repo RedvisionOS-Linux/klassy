@@ -129,7 +129,7 @@ Button *Button::create(KDecoration3::DecorationButtonType type, KDecoration3::De
             break;
 
         case KDecoration3::DecorationButtonType::Menu:
-            setAcceptedMouseButtons(Qt::NoButton);
+            b->setAcceptedButtons(Qt::NoButton);
             QObject::connect(c, &KDecoration3::DecoratedWindow::iconChanged, b, [b]() {
                 b->update();
             });
