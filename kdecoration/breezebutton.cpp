@@ -129,6 +129,7 @@ Button *Button::create(KDecoration3::DecorationButtonType type, KDecoration3::De
             break;
 
         case KDecoration3::DecorationButtonType::Menu:
+            setAcceptedMouseButtons(Qt::NoButton);
             QObject::connect(c, &KDecoration3::DecoratedWindow::iconChanged, b, [b]() {
                 b->update();
             });
@@ -186,8 +187,7 @@ void Button::paint(QPainter *painter, const QRectF &repaintRegion)
     if (type() == KDecoration3::DecorationButtonType::Menu) {
         // draw a background only with Full-sized background shapes;
         // for standalone/GTK we draw small buttons so can't draw menu
-        if (m_d->buttonBackgroundType() == ButtonBackgroundType::FullHeight && !(isStandAlone() || m_isGtkCsdButton))
-            paintFullHeightButtonBackground(painter);
+        // Decorative app icon only: no hover/press background
 
         // translate from icon offset -- translates to the edge of smallButtonPaddedSize
         painter->translate(m_iconOffset);
