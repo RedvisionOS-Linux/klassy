@@ -151,7 +151,7 @@ function(build_Qt6)
     set(BREEZE_HAVE_KSTYLE ${KF6FrameworkIntegration_FOUND})
     set(BREEZE_HAVE_QTQUICK ${Qt6Quick_FOUND})
 
-    add_subdirectory(kstyle kstyle6)
+    # add_subdirectory(kstyle kstyle6)
     add_subdirectory(libbreezecommon libbreezecommon6)
 
     if(WITH_DECORATIONS)
@@ -164,10 +164,10 @@ function(build_Qt6)
         add_definitions( -DKDECORATION_VERSION_MAJOR=${KDECORATION_VERSION_MAJOR} -DKDECORATION_VERSION_MINOR=${KDECORATION_VERSION_MINOR} -DKDECORATION_VERSION_PATCH=${KDECORATION_VERSION_PATCH})
 
         add_subdirectory(kdecoration)
-        add_subdirectory(icons)
-        add_subdirectory(layout-templates)
-        add_subdirectory(look-and-feel)
-        add_subdirectory(desktoptheme)
+        # add_subdirectory(icons)
+        # add_subdirectory(layout-templates)
+        # add_subdirectory(look-and-feel)
+        # add_subdirectory(desktoptheme)
     endif()
 
     ki18n_install(po)
@@ -197,7 +197,7 @@ if(BUILD_QT6)
 endif()
 
 include(KDEInstallDirs)
-add_subdirectory(colors)
+# add_subdirectory(colors)
 
 # add clang-format target for all our real source files
 file(GLOB_RECURSE ALL_CLANG_FORMAT_SOURCE_FILES *.cpp *.h)
