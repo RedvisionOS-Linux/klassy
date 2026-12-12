@@ -358,7 +358,7 @@
             <choice name="AccentNegativeClose" />
             <choice name="AccentTrafficLights" />
         </choices>
-        <default>AccentNegativeClose</default>
+        <default>TitleBarTextNegativeClose</default>
     </entry>
 
     <entry name="NegativeCloseBackgroundHoverPress$(NegativeCloseBackgroundHoverPressActive)" type = "Bool">
@@ -505,7 +505,7 @@
                 <value>Active</value>
             </values>
         </parameter>
-        <default>true</default>
+        <default>false</default>
     </entry>
 
     <entry name="ShowIconOnHover$(ShowIconOnHoverActive)" type = "Bool">
@@ -535,7 +535,7 @@
                 <value>Active</value>
             </values>
         </parameter>
-        <default>true</default>
+        <default>false</default>
     </entry>
 
     <entry name="ShowIconNormally$(ShowIconNormallyActive)" type = "Bool">
@@ -684,7 +684,7 @@
                 <value>Active</value>
             </values>
         </parameter>
-        <default>true</default>
+        <default>false</default>
     </entry>
 
     <entry name="ShowCloseIconOnHover$(ShowCloseIconOnHoverActive)" type = "Bool">
@@ -714,7 +714,7 @@
                 <value>Active</value>
             </values>
         </parameter>
-        <default>true</default>
+        <default>false</default>
     </entry>
 
     <entry name="ShowCloseIconNormally$(ShowCloseIconNormallyActive)" type = "Bool">
