@@ -148,7 +148,7 @@
 
     <!-- ______________________________ANIMATIONS______________________________ -->
     <entry name="AnimationsEnabled" type = "Bool">
-        <default>true</default>
+        <default>false</default>
     </entry>
     
     <entry name="AnimationsSpeedRelativeSystem" type = "Int">
@@ -967,7 +967,7 @@
             <choice name="WindowOutlineCustomColor" />
             <choice name="WindowOutlineCustomWithContrast" />
         </choices>
-        <default param ="Active">WindowOutlineContrast</default>
+        <default param ="Active">WindowOutlineNone</default>
         <default param ="Inactive">WindowOutlineContrast</default>
     </entry>
 
